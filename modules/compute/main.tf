@@ -15,7 +15,7 @@ resource "aws_launch_template" "app" {
   name_prefix   = "${var.project_name}-${var.environment}-"
   image_id      = var.ami_id
   instance_type = var.instance_type
-  
+
   user_data = base64encode(<<-EOF
     #!/bin/bash
     set -e
