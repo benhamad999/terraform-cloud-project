@@ -1,0 +1,53 @@
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform variable files - secrets
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Sensitive credentials
+*.pem
+*.key
+credentials
+.aws/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local Terraform experiments
+/backend-smoke-test/
+/provider-test/
+/provider-test-resource/
+
+# Local state inspection and test files
+current-state.json
+terraform.tfstate*.json
+backend-test*.txt
