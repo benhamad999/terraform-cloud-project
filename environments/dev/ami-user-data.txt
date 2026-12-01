@@ -1,0 +1,23 @@
+
+#!/bin/bash
+set -eux
+
+apt-get update
+apt-get install -y nginx
+
+systemctl enable nginx
+systemctl start nginx
+
+cat > /var/www/html/index.html <<'EOF'
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Terraform Cloud Project</title>
+</head>
+<body>
+    <h1>Terraform Cloud Project</h1>
+    <p>Nginx installed successfully.</p>
+    <p>Custom AMI Builder</p>
+</body>
+</html>
+EOF
